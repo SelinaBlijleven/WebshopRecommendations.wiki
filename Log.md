@@ -11,3 +11,7 @@ Week 3
 Monday 10th of April: Topic assigned. Called supervisor Maarten Marx about project.
 Friday 15th of April: Met with supervisor Justin van Wees at his office.
 Assignment 4: Literature draft (in process)
+
+Week 4
+Thursday 21st of April: Meet with Maarten Marx at Science Park about project plan. Deadline for presentation slides about project plan.
+Friday 22nd of April: Deadline for written project plan.
