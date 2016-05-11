@@ -19,10 +19,11 @@ Friday 22nd of April: Deadline for written project plan.
 Week 5  
 Self study (literature)
 Signing NDA + waiting for data
+Friday 29th of April: Data received.
 
 Week 6  
 Study trip to Krakow
 
 Week 7  
-Accessing data  
+Decrypting data, gathering insights, deciding on approach.  
 Thursday 12th of May: Meet with Maarten Marx @ Science Park
