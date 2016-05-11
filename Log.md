@@ -17,10 +17,14 @@ Thursday 21st of April: Meet with Maarten Marx at Science Park about project pla
 Friday 22nd of April: Deadline for written project plan.
 
 Week 5
+
 Self study
 
 Week 6
+
 Study trip to Krakow
 
 Week 7
+
 Accessing data
+Thursday 12th of May: Meet with Maarten Marx @ Science Park
