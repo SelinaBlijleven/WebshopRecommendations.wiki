@@ -15,3 +15,12 @@ Assignment 4: Literature draft (in process)
 Week 4
 Thursday 21st of April: Meet with Maarten Marx at Science Park about project plan. Deadline for presentation slides about project plan.
 Friday 22nd of April: Deadline for written project plan.
+
+Week 5
+Self study
+
+Week 6
+Study trip to Krakow
+
+Week 7
+Accessing data
