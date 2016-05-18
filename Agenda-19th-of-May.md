@@ -1,3 +1,4 @@
 Subject: Data analysis with pandas.  
-* Colors etc. sometimes have low frequencies; Filter?  
-* Similarity  
+* Low frequencies detected in some attributes: Should these be filtered/corrected?
+* Similarity measure between products
+* Layout problems in figures
